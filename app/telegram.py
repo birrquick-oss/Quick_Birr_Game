@@ -16,7 +16,7 @@ ADMIN_PASSWORD = os.getenv("ADMIN_PASSWORD", "123456789")
 ADMIN_TELEGRAM_ID = str(os.getenv("ADMIN_TELEGRAM_ID", "")).strip()
 
 # 🔗 Backend & Mini App URL
-SERVER_URL = os.getenv("SERVER_URL", "https:/").rstrip('/')
+SERVER_URL = os.getenv("SERVER_URL", "https://quick-birr-bingo.onrender.com" ).rstrip('/')
 BACKEND_URL = os.getenv("BACKEND_URL", "http://127.0.0.1:8000" if os.getenv("Render_ENVIRONMENT") else SERVER_URL).rstrip('/')
 MINI_APP_URL = SERVER_URL
 
