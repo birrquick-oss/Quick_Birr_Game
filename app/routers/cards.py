@@ -41,13 +41,13 @@ def get_target_bot_card_count() -> int:
     hour = (now.hour + 3) % 24
 
     if 6 <= hour < 13:
-        return random.randint(20, 50)
+        return random.randint(5, 10)
     elif 13 <= hour <= 23:
-        return random.randint(30, 60)
+        return random.randint(10, 15)
     elif 0 <= hour < 3:
-        return random.randint(40, 70)
+        return random.randint(5, 10)
     else:
-        return random.randint(50, 80)
+        return random.randint(10, 15)
 
 async def trigger_bot_card_purchases(game_id: int, bet_amount: float = 10.0):
     """
