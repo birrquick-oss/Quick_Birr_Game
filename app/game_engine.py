@@ -84,13 +84,13 @@ class GameEngine:
         hour = (now.hour + 3) % 24
 
         if 6 <= hour < 13:
-            return random.randint(80, 100)
+            return random.randint(5, 10)
         elif 13 <= hour <= 23:
-            return random.randint(100, 200)
+            return random.randint(10, 20)
         elif 0 <= hour < 3:
-            return random.randint(150, 200)
+            return random.randint(15, 30)
         else:
-            return random.randint(100, 200)
+            return random.randint(20, 30)
 
     async def auto_buy_bot_cards(self, game_id: int):
         db: Session = None
